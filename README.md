@@ -36,10 +36,10 @@ The English summary from LED is translated with MarianMT (`Helsinki-NLP/opus-mt-
 
 | Path | What it is |
 | --- | --- |
-| `notebooks/01_led_finetuning.ipynb` | Main pipeline: dataset, preprocessing, LED architecture, fine-tuning, evaluation, unseen documents |
-| `notebooks/02_bonus_experiments.ipynb` | Input-length experiment and Arabic summaries; loads the model saved by notebook 01 |
-| `notebooks/03_bart_news_baseline.ipynb` | Earlier approach: BART-base fine-tuned on CNN/DailyMail news, used for comparison |
-| `report/Text_Summarization_of_Long_Documents_with_LED.pdf` | Full project report |
+| `01_led_finetuning.ipynb` | Main pipeline: dataset, preprocessing, LED architecture, fine-tuning, evaluation, unseen documents |
+| `02_bonus_experiments.ipynb` | Input-length experiment and Arabic summaries; loads the model saved by notebook 01 |
+| `03_bart_news_baseline.ipynb` | Earlier approach: BART-base fine-tuned on CNN/DailyMail news, used for comparison |
+| `Text_Summarization_of_Long_Documents_with_LED.pdf` | Full project report |
 
 ## How to run
 
