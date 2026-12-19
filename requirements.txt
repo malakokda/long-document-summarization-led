@@ -1,0 +1,15 @@
+torch
+transformers>=4.40
+datasets
+huggingface_hub
+evaluate
+rouge_score
+bert_score
+sacremoses
+sentencepiece
+accelerate
+numpy
+pandas
+matplotlib
+seaborn
+gradio
